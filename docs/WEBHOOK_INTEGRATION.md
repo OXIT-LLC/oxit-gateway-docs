@@ -18,9 +18,26 @@ The OXIT Gateway Portal provides real-time webhook notifications for gateway dia
    - **Webhook Token**: Your API key for authentication
 5. Click **Save**
 
-### 2. Receive Data
+### 2. Configure Check-in Frequency (Optional)
 
-The portal will POST gateway data to your endpoint with each gateway check-in.
+Control how often your gateways send data (and trigger webhooks) by adjusting the **Diagnostic Payload Interval**:
+
+1. Navigate to **Gateways** and select a gateway
+2. Scroll to the **Advanced** section
+3. Click **Set Interval** next to "Set Diagnostic Payload Value"
+4. Enter your desired interval and click **Save**
+
+| Setting | Range | Default | Description |
+|---------|-------|---------|-------------|
+| **Diagnostic Interval** | 30 sec - 8 hours | 5 minutes | Primary webhook trigger frequency |
+| **Heartbeat Interval** | 30 sec - 8 hours | 5 minutes | Basic connectivity check |
+| **Position Interval** | 30 sec - 8 hours | 5 minutes | GPS location updates |
+
+> **Note:** The Diagnostic Interval is the primary setting that controls webhook frequency. Heartbeat and Position data are bundled with diagnostic payloads.
+
+### 3. Receive Data
+
+The portal will POST gateway data to your endpoint at each diagnostic interval.
 
 ---
 
@@ -376,5 +393,6 @@ For technical support or questions about webhook integration:
 
 | Version | Date | Changes |
 |---------|------|---------|
+| 1.1 | January 2026 | Added check-in frequency configuration documentation |
 | 1.0 | January 2025 | Initial webhook integration release |
 
