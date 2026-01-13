@@ -369,7 +369,6 @@ const rssi = data.wifi_rssi || data.ppp_rssi || 'N/A';
 For technical support or questions about webhook integration:
 
 - **Email**: support@oxit.com
-- **Documentation**: https://docs.oxit.com
 
 ---
 
