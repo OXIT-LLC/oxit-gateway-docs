@@ -21,4 +21,4 @@ Official documentation and integration guides for OXIT Gateway products.
 
 ## License
 
-Copyright © 2025 OXIT LLC. All rights reserved.
+Copyright © 2026 OXIT LLC. All rights reserved.
