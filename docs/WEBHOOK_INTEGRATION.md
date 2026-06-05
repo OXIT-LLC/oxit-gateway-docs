@@ -10,6 +10,8 @@ The OXIT Gateway Portal provides real-time webhook notifications for gateway dia
 
 ### 1. Configure Your Webhook
 
+> **Requires Owner access.** The **Configurations** page is only visible to users with the **Owner** role. If you log in and see only **Gateway Types** and **Users** under **Settings** (no **Configurations** option), your account has the **Administrator** role and cannot reach the webhook settings. Ask your account Owner to either enter the webhook details for you or promote your account to Owner. See [Don't See the Configurations Option?](#dont-see-the-configurations-option) below.
+
 1. Log into the [OXIT Gateway Portal](https://carbon.oxtech.com)
 2. Navigate to **Settings** → **Configurations**
 3. Click **Edit**
@@ -355,6 +357,13 @@ app.post('/gateway-webhook', async (req, res) => {
 
 ## Troubleshooting
 
+### Don't See the Configurations Option?
+
+The **Settings** → **Configurations** page is restricted to the **Owner** role. If **Settings** only shows **Gateway Types** and **Users**, your account is an **Administrator** and cannot access webhook configuration. You have two options:
+
+- Ask your account Owner (or OXIT support) to enter the webhook URL and token for you.
+- Have your account promoted to Owner so you can manage webhooks yourself. An existing Owner goes to **Settings** → **Users**, selects your user, and clicks **Promote To Owner**.
+
 ### Webhook Not Receiving Data
 
 1. **Verify configuration** - Check Settings → Configurations for correct URL
@@ -393,6 +402,7 @@ For technical support or questions about webhook integration:
 
 | Version | Date | Changes |
 |---------|------|---------|
+| 1.2 | June 2026 | Clarified that the Configurations page (webhook setup) requires the Owner role; added troubleshooting for the missing Configurations menu |
 | 1.1 | January 2026 | Added check-in frequency configuration documentation |
 | 1.0 | January 2025 | Initial webhook integration release |
 
